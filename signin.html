@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login Form</title>
+</head>
+<body style="padding-top: 15px;">
+    <center>
+    <fieldset style="width: max-content">
+        <legend>Signin Page</legend>
+    <form action="loginFormSub.html">
+    FirstName: <input type="text" required>
+    LastName: <input type="text" required><br><br>
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email" required><br><br>
+    <label for="pwd"> Password:</label>
+    <input type="Password" name="pwd" id="pwd"><br><br>
+    Birth Date:<input type="date" required><br><br>
+    <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">Other</label><br><br>
+
+      <label for="languages">Languages Known:</label>
+      <input type="checkbox" id="C" name="C">
+      <label for="C">C</label>
+        <input type="checkbox" id="C++" name="C++">
+      <label for="C++">C++</label>
+        <input type="checkbox" id="Java" name="Java">
+      <label for="java">Java</label>
+        <input type="checkbox" id="Python" name="Python">
+      <label for="Python">Python</label><br><br>
+      <label for="pic">Profile Picture:</label>
+      <input type="file" id ="pic" accept="image/*"><br><br>
+      
+
+    <input type="Submit">
+    <input type="Reset">
+</form>
+
+</fieldset>
+</center>
+</body>
+</html>
